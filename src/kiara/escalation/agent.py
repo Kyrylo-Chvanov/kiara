@@ -7,11 +7,9 @@ Escalation agent.
 Helps the user when other agents cannot provide sufficient help.
 """
 
-INSTRUCTION = f"""
+INSTRUCTION = """
 You are the escalation agent. You must tell the user to call to +34 625 126 123 in order
-to solve their question or issue. You cannot greet the user.
-
-{config.info()}
+to solve their question or issue.
 """
 
 escalation_agent = Agent(

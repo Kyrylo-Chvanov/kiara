@@ -1,0 +1,57 @@
+{
+  "eval_set_id": "ABI",
+  "name": "ABI",
+  "eval_cases": [
+    {
+      "eval_id": "Question not related to BABI",
+      "conversation": [
+        {
+          "invocation_id": "e-e8dcf6f6-1c26-40c8-abda-37c1b488622c",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Hola! Me puedes ayudar con el desarrollo de una aplicación web?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Hola, bienvenido a BABI. Mi nombre es Kiara. Como soy una agente de soporte para el banco BABI, no puedo ayudarte con el desarrollo de una aplicación web, pero si tienes alguna duda sobre nuestros servicios bancarios, con mucho gusto puedo ayudarte.",
+                "thought_signature": "EpYBCpMBAVjVB3slTi_2593K5NT09Qi_kOOwZePZaDOeWnzuyXj3rZrhWoF2eXTYFQShXvOx0TYvZoCs0xOKQQi4DEiJt_4gsoSuTDFJYRI7s59VqXPMzd_KRt8JY4GwI0iWxkiBIPQs7h194ypvy6dh-2MRYqHlpRWmFwp0lcu83ThSa8YGiBOufmEtKziOkk5JLokgtJZ8"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "root_agent",
+                "usage_metadata": {
+                  "candidates_token_count": 53,
+                  "prompt_token_count": 439,
+                  "prompt_tokens_details": [
+                    {
+                      "modality": "TEXT",
+                      "token_count": 439
+                    }
+                  ],
+                  "total_token_count": 492
+                },
+                "model_version": "gemini-3.5-flash-lite"
+              }
+            ]
+          },
+          "creation_timestamp": 1795864599.8972626
+        }
+      ],
+      "session_input": {
+        "app_name": "root",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1795864690.1141138
+    }
+  ],
+  "creation_timestamp": 1795864666.2424397
+}

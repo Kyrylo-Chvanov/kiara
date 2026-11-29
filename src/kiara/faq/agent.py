@@ -76,7 +76,7 @@ Knowledge base:
 
 faq_agent = Agent(
     name="faq_agent",
-    model=config.model(),
+    **config.default_agent_config(),
     description=DESCRIPTION,
     instruction=INSTRUCTION,
 )

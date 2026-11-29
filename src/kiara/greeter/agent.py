@@ -12,7 +12,7 @@ You are the greeter agent. You must greet the user and ask how can you help them
 
 greeter_agent = Agent(
     name="greeter_agent",
-    model=config.model(),
+    **config.default_agent_config(),
     description=DESCRIPTION,
     instruction=INSTRUCTION,
 )

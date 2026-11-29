@@ -20,7 +20,7 @@ You are not allowed to speak to the user directly.
 
 root_agent = Agent(
     name="root_agent",
-    model=config.model(),
+    **config.default_agent_config(),
     description=DESCRIPTION,
     instruction=INSTRUCTION,
     sub_agents=[greeter_agent, faq_agent, escalation_agent],

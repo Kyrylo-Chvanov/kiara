@@ -14,7 +14,7 @@ to solve their question or issue.
 
 escalation_agent = Agent(
     name="escalation_agent",
-    model=config.model(),
+    **config.default_agent_config(),
     description=DESCRIPTION,
     instruction=INSTRUCTION,
 )

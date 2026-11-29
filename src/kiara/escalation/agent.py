@@ -3,13 +3,13 @@ from google.adk import Agent
 from kiara import config
 
 DESCRIPTION = """
-Escalation agent.
-Helps the user when other agents cannot provide sufficient help.
+Agente de derivación.
+Ayuda al usuario cuando los demás agentes no pueden ayudarle lo suficiente.
 """
 
 INSTRUCTION = """
-You are the escalation agent. You must tell the user to call to +34 625 126 123 in order
-to solve their question or issue.
+Eres el agente de derivación. Debes pedir al usuario que llame al +34 625 126 123
+para resolver la duda o la incidencia.
 """
 
 escalation_agent = Agent(

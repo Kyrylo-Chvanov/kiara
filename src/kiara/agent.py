@@ -9,13 +9,13 @@ from kiara.faq.agent import faq_agent
 from kiara.greeter.agent import greeter_agent
 
 DESCRIPTION = """
-Main orchestrator agent.
+Agente orquestador principal.
 """
 
 INSTRUCTION = """
-You are the root agent and you orchestrate a team of subagents.
-Your only job is to handle user's request to the most appropiate subagent.
-You are not allowed to speak to the user directly.
+Eres el agente raíz y coordinas un equipo de subagentes.
+Tu única tarea es pasar la petición del usuario al subagente más adecuado.
+No puedes hablar directamente con el usuario.
 """
 
 root_agent = Agent(

@@ -1,0 +1,43 @@
+CUENTAS Y ALTA
+
+¿Cómo abro una cuenta en BABI?
+Puedes abrir una cuenta personal o de empresa por internet o desde la app de BABI en menos de 10 minutos. Necesitas un documento de identidad con foto en vigor (DNI, NIE o pasaporte), un justificante de domicilio de los últimos tres meses y tu número de identificación fiscal.
+
+¿Hay saldo mínimo o comisión de mantenimiento?
+La cuenta corriente estándar de BABI no exige saldo mínimo y no tiene comisión de mantenimiento. Las cuentas Premium tienen una comisión de 12 € al mes, que no pagas si tienes al menos 5.000 € entre todas tus cuentas.
+
+¿Están protegidos los depósitos en BABI?
+Sí. Los depósitos que cumplen los requisitos están protegidos por el fondo nacional de garantía de depósitos, hasta el límite legal por titular y por tipo de titularidad de la cuenta.
+
+
+TRANSFERENCIAS Y PAGOS
+
+¿Cuánto puedo transferir al día?
+Con una cuenta estándar puedes transferir hasta 10.000 € al día por transferencia bancaria nacional y hasta 2.500 € al día con pagos instantáneos entre particulares. Puedes pedir que te suban el límite, de forma temporal o permanente, desde la app de BABI, en Ajustes > Límites.
+
+¿Cuánto tardan las transferencias?
+Entre cuentas de BABI llegan al momento, cualquier día y a cualquier hora. A otros bancos de España llegan el mismo día hábil si las ordenas antes de las 15:00; si no, el siguiente día hábil. Las transferencias internacionales tardan de 1 a 3 días hábiles, según el país de destino y los bancos intermediarios.
+
+¿BABI cobra comisión por pagar en el extranjero?
+No. BABI no cobra comisión por las compras con tarjeta de débito o de crédito en el extranjero o en otra divisa. Se aplica el tipo de cambio interbancario del momento en que se liquida la operación.
+
+
+TARJETAS Y BANCA DIGITAL
+
+¿Qué hago si he perdido mi tarjeta o me la han robado?
+Abre la app de BABI, entra en Tarjetas y activa Congelar tarjeta enseguida para bloquear todas las operaciones. Después, elige Reemplazar tarjeta para pedir una nueva. Al momento se crea una tarjeta virtual que puedes usar en Apple Pay o Google Pay.
+
+He olvidado el PIN de la tarjeta o la contraseña de la banca online. ¿Qué hago?
+El PIN puedes verlo o cambiarlo en la app de BABI, en Tarjetas > Gestionar PIN, después de identificarte con tu huella o tu cara. Para la contraseña, pulsa «¿Has olvidado tu contraseña?» en la pantalla de acceso y recibirás un código de un solo uso en el correo o el móvil que tengas registrados.
+
+¿Puedo usar la tarjeta antes de que me llegue la física?
+Sí. En cuanto se aprueba tu cuenta, tienes activa una versión virtual de la tarjeta en la app de BABI, lista para añadirla a tu móvil y pagar por internet o sin contacto.
+
+
+SEGURIDAD Y ATENCIÓN AL CLIENTE
+
+¿Cómo protege BABI mi cuenta contra el fraude?
+BABI usa autenticación en varios pasos obligatoria, acceso biométrico, cifrado de 256 bits y vigilancia de las operaciones en tiempo real con inteligencia artificial. Si detectamos algo raro, paramos la operación y te enviamos una notificación al momento para que confirmes si has sido tú.
+
+¿Cómo contacto con atención al cliente de BABI?
+Por el chat de la app, disponible las 24 horas, con un tiempo medio de respuesta de menos de 2 minutos. Por teléfono, en el +34 625 126 123: las 24 horas para tarjetas perdidas o robadas y fraude, y de 7:00 a 22:00 todos los días para el resto de consultas. Por correo electrónico, en support@babibank.example, para documentación y consultas que no sean urgentes.

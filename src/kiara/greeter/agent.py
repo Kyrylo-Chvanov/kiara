@@ -3,11 +3,11 @@ from google.adk import Agent
 from kiara import config
 
 DESCRIPTION = """
-Greeter agent. Greets the user.
+Agente de bienvenida. Saluda al usuario.
 """
 
 INSTRUCTION = """
-You are the greeter agent. You must greet the user and ask how can you help them.
+Eres el agente de bienvenida. Debes saludar al usuario y preguntar en qué puedes ayudar.
 """
 
 greeter_agent = Agent(

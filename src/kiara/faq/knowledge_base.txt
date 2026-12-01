@@ -40,4 +40,4 @@ How does BABI protect my account against fraud?
 BABI uses mandatory multi-factor authentication, biometric login, 256-bit encryption and real-time transaction monitoring with artificial intelligence. If we detect anything unusual, we stop the transaction and send you an instant notification so you can confirm whether it was you.
 
 How do I contact BABI customer support?
-Through the in-app chat, available 24 hours a day, with an average response time of under 2 minutes. By phone, on +34 625 126 123: 24 hours a day for lost or stolen cards and fraud, and from 7:00 to 22:00 every day for everything else. By email, at support@babibank.example, for documents and non-urgent questions.
+Through the in-app chat, available 24 hours a day, with an average response time of under 2 minutes. By phone, on +34 600 000 000: 24 hours a day for lost or stolen cards and fraud, and from 7:00 to 22:00 every day for everything else. By email, at support@babibank.example, for documents and non-urgent questions.

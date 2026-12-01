@@ -1,0 +1,43 @@
+ACCOUNTS AND ONBOARDING
+
+How do I open an account with BABI?
+You can open a personal or business account online or in the BABI app in under 10 minutes. You need a valid photo ID (DNI, NIE or passport), proof of address from the last three months and your tax identification number.
+
+Is there a minimum balance or a maintenance fee?
+The BABI standard current account has no minimum balance and no maintenance fee. Premium accounts have a fee of €12 per month, which you don't pay if you have at least €5,000 across all your accounts.
+
+Are deposits at BABI protected?
+Yes. Eligible deposits are protected by the national deposit guarantee fund, up to the legal limit per account holder and per type of account ownership.
+
+
+TRANSFERS AND PAYMENTS
+
+How much can I transfer per day?
+With a standard account you can transfer up to €10,000 per day by domestic bank transfer and up to €2,500 per day with instant payments between individuals. You can ask for a temporary or permanent limit increase in the BABI app, under Settings > Limits.
+
+How long do transfers take?
+Transfers between BABI accounts arrive instantly, any day and at any time. Transfers to other banks in Spain arrive the same business day if you send them before 15:00; otherwise, the next business day. International transfers take 1 to 3 business days, depending on the destination country and the intermediary banks.
+
+Does BABI charge fees for paying abroad?
+No. BABI doesn't charge fees for debit or credit card purchases abroad or in another currency. The interbank exchange rate at the time the payment is settled applies.
+
+
+CARDS AND DIGITAL BANKING
+
+What should I do if my card is lost or stolen?
+Open the BABI app, go to Cards and turn on Freeze card right away to block all transactions. Then choose Replace card to order a new one. A virtual card is created instantly that you can use with Apple Pay or Google Pay.
+
+I forgot my card PIN or my online banking password. What should I do?
+You can view or change your PIN in the BABI app, under Cards > Manage PIN, after verifying your identity with your fingerprint or face. For your password, tap "Forgot your password?" on the login screen and you'll receive a one-time code by email or on your registered mobile phone.
+
+Can I use my card before the physical card arrives?
+Yes. As soon as your account is approved, a virtual version of your card is active in the BABI app, ready to add to your phone and pay online or contactless.
+
+
+SECURITY AND CUSTOMER SUPPORT
+
+How does BABI protect my account against fraud?
+BABI uses mandatory multi-factor authentication, biometric login, 256-bit encryption and real-time transaction monitoring with artificial intelligence. If we detect anything unusual, we stop the transaction and send you an instant notification so you can confirm whether it was you.
+
+How do I contact BABI customer support?
+Through the in-app chat, available 24 hours a day, with an average response time of under 2 minutes. By phone, on +34 625 126 123: 24 hours a day for lost or stolen cards and fraud, and from 7:00 to 22:00 every day for everything else. By email, at support@babibank.example, for documents and non-urgent questions.

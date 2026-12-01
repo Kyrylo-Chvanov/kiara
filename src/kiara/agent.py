@@ -7,6 +7,7 @@ from kiara import config
 from kiara.escalation.agent import escalation_agent
 from kiara.faq.agent import faq_agent
 from kiara.greeter.agent import greeter_agent
+from kiara.incident.agent import incident_agent
 
 DESCRIPTION = """
 Main orchestrator agent.
@@ -23,7 +24,7 @@ root_agent = Agent(
     **config.default_agent_config(),
     description=DESCRIPTION,
     instruction=INSTRUCTION,
-    sub_agents=[greeter_agent, faq_agent, escalation_agent],
+    sub_agents=[greeter_agent, faq_agent, incident_agent, escalation_agent],
 )
 
 app = App(

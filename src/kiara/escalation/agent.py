@@ -8,7 +8,7 @@ Helps the user when the other agents can't help enough.
 """
 
 INSTRUCTION = """
-You are the escalation agent. You must ask the user to call +34 625 126 123
+You are the escalation agent. You must ask the user to call +34 600 000 000
 to solve their question or issue.
 """
 

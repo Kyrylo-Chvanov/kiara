@@ -1,15 +1,11 @@
 import re
-import sqlite3
-from collections.abc import Iterator
-from contextlib import contextmanager
 from datetime import UTC, datetime
 from enum import StrEnum
-from os import environ
 from pathlib import Path
 
 from pydantic import BaseModel, Field
 
-DEFAULT_DB_PATH = Path(__file__).parent / "incidents.db"
+from kiara.database import connect, db_path
 
 _SCHEMA = """
 CREATE TABLE IF NOT EXISTS incidents (
@@ -58,13 +54,13 @@ def parse_number(number: str) -> int | None:
 
 class IncidentStore:
     def __init__(self, path: Path | str | None = None) -> None:
-        self.path = Path(path or environ.get("KIARA_DB_PATH") or DEFAULT_DB_PATH)
-        with self._connect() as connection:
+        self.path = Path(path) if path else db_path()
+        with connect(self.path) as connection:
             connection.execute(_SCHEMA)
 
     def create(self, new: NewIncident) -> Incident:
         created_at = datetime.now(UTC)
-        with self._connect() as connection:
+        with connect(self.path) as connection:
             cursor = connection.execute(
                 "INSERT INTO incidents (category, description, status, created_at) VALUES (?, ?, ?, ?)",
                 (new.category, new.description, Status.OPEN, created_at.isoformat()),
@@ -81,7 +77,7 @@ class IncidentStore:
         incident_id = parse_number(number)
         if incident_id is None:
             return None
-        with self._connect() as connection:
+        with connect(self.path) as connection:
             row = connection.execute(
                 "SELECT category, description, status, created_at FROM incidents WHERE id = ?",
                 (incident_id,),
@@ -96,12 +92,3 @@ class IncidentStore:
             status=status,
             created_at=datetime.fromisoformat(created_at),
         )
-
-    @contextmanager
-    def _connect(self) -> Iterator[sqlite3.Connection]:
-        connection = sqlite3.connect(self.path)
-        try:
-            with connection:
-                yield connection
-        finally:
-            connection.close()

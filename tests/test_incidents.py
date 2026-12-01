@@ -19,7 +19,7 @@ def test_numbers_are_consecutive(db_path):
     store = IncidentStore()
 
     first = store.create(NewIncident(category=Category.LOST_OR_STOLEN_CARD, description="Card stolen"))
-    second = store.create(NewIncident(category=Category.OTHER, description="Something else"))
+    second = store.create(NewIncident(category=Category.CARD_PROBLEM, description="Card declined"))
 
     assert (first.number, second.number) == ("INC-000001", "INC-000002")
     assert first.status == Status.OPEN
@@ -40,7 +40,7 @@ def test_get_returns_none_for_unknown_numbers(db_path, number):
 
 @pytest.mark.parametrize(
     ("category", "description"),
-    [("pizza", "Valid description"), ("other", "abc"), ("other", "x" * 501)],
+    [("pizza", "Valid description"), ("other", "My house is on fire"), ("card_problem", "abc"), ("card_problem", "x" * 501)],
 )
 def test_new_incident_rejects_invalid_data(category, description):
     with pytest.raises(ValidationError):

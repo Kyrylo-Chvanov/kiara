@@ -24,10 +24,10 @@ CREATE TABLE IF NOT EXISTS incidents (
 
 class Category(StrEnum):
     LOST_OR_STOLEN_CARD = "lost_or_stolen_card"
+    CARD_PROBLEM = "card_problem"
     UNRECOGNIZED_CHARGE = "unrecognized_charge"
     TRANSFER_PROBLEM = "transfer_problem"
     ACCESS_PROBLEM = "access_problem"
-    OTHER = "other"
 
 
 class Status(StrEnum):

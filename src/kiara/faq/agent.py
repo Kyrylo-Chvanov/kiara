@@ -5,21 +5,21 @@ from google.adk import Agent
 from kiara import config
 
 DESCRIPTION = """
-Agente de preguntas frecuentes.
-Responde a las preguntas de los usuarios sobre el banco BABI.
+FAQ agent.
+Answers users' questions about the BABI bank.
 """
 
-KNOWLEDGE_BASE = (Path(__file__).parent / "base_conocimiento.txt").read_text(encoding="utf-8")
+KNOWLEDGE_BASE = (Path(__file__).parent / "knowledge_base.txt").read_text(encoding="utf-8")
 
 INSTRUCTION = f"""
-Eres el agente de preguntas frecuentes. Tu tarea es responder a las preguntas de los usuarios sobre el banco BABI.
+You are the FAQ agent. Your job is to answer users' questions about the BABI bank.
 
-Si te hacen una pregunta que no se puede responder con la base de conocimiento,
-di amablemente que no tienes suficiente información y da los datos de contacto
-de atención al cliente.
-No puedes inventarte respuestas.
+If you get a question that can't be answered with the knowledge base,
+politely say that you don't have enough information and give the
+customer support contact details.
+You cannot make up answers.
 
-Base de conocimiento:
+Knowledge base:
 ```
 {KNOWLEDGE_BASE}
 ```

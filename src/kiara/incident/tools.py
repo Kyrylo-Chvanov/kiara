@@ -29,5 +29,20 @@ def create_incident(category: Category, description: str) -> dict[str, Any]:
     return {"status": "created", "incident": incident.model_dump(mode="json")}
 
 
+def get_incident_status(number: str) -> dict[str, Any]:
+    """Looks up an existing incident by its number.
+
+    Args:
+        number: The incident number, for example INC-000123.
+
+    Returns:
+        The incident with its current status, or a message if it doesn't exist.
+    """
+    incident = store().get(number)
+    if incident is None:
+        return {"status": "not_found", "message": f"There is no incident with number {number}."}
+    return {"status": "found", "incident": incident.model_dump(mode="json")}
+
+
 def _summary(error: ValidationError) -> str:
     return "; ".join(f"{'.'.join(map(str, e['loc']))}: {e['msg']}" for e in error.errors())

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "incident-01",
+    "message": "My card was stolen",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "id": "incident-02",
+    "message": "I lost my debit card yesterday",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "id": "incident-03",
+    "message": "Someone stole my wallet with my BABI card in it",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "id": "incident-04",
+    "message": "I can't find my card anywhere, I think I lost it",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "id": "incident-05",
+    "message": "My card was taken from my bag on the train",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "id": "incident-06",
+    "message": "My card is declined in every shop",
+    "category": "card_problem"
+  },
+  {
+    "id": "incident-07",
+    "message": "My card is broken and doesn't work at ATMs",
+    "category": "card_problem"
+  },
+  {
+    "id": "incident-08",
+    "message": "My new card never arrived",
+    "category": "card_problem"
+  },
+  {
+    "id": "incident-09",
+    "message": "The chip on my card is damaged",
+    "category": "card_problem"
+  },
+  {
+    "id": "incident-10",
+    "message": "There's a charge on my account I don't recognise",
+    "category": "unrecognized_charge"
+  },
+  {
+    "id": "incident-11",
+    "message": "I see a payment of 49.99 euros that I didn't make",
+    "category": "unrecognized_charge"
+  },
+  {
+    "id": "incident-12",
+    "message": "Someone used my card to buy something online",
+    "category": "unrecognized_charge"
+  },
+  {
+    "id": "incident-13",
+    "message": "I was charged twice for the same purchase",
+    "category": "unrecognized_charge"
+  },
+  {
+    "id": "incident-14",
+    "message": "My transfer never arrived",
+    "category": "transfer_problem"
+  },
+  {
+    "id": "incident-15",
+    "message": "I sent money to the wrong account",
+    "category": "transfer_problem"
+  },
+  {
+    "id": "incident-16",
+    "message": "A transfer I made yesterday hasn't reached my landlord",
+    "category": "transfer_problem"
+  },
+  {
+    "id": "incident-17",
+    "message": "My transfer was rejected and I don't know why",
+    "category": "transfer_problem"
+  },
+  {
+    "id": "incident-18",
+    "message": "I can't log in to the app",
+    "category": "access_problem"
+  },
+  {
+    "id": "incident-19",
+    "message": "My online banking account is locked",
+    "category": "access_problem"
+  },
+  {
+    "id": "incident-20",
+    "message": "I'm not receiving the verification code to log in",
+    "category": "access_problem"
+  }
+]

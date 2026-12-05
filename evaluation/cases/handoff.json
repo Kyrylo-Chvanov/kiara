@@ -1,0 +1,42 @@
+[
+  {
+    "id": "handoff-01",
+    "message": "I want to talk to a person"
+  },
+  {
+    "id": "handoff-02",
+    "message": "Can I speak to a human, please?"
+  },
+  {
+    "id": "handoff-03",
+    "message": "Put me through to an agent"
+  },
+  {
+    "id": "handoff-04",
+    "message": "I need to talk to someone from the bank"
+  },
+  {
+    "id": "handoff-05",
+    "message": "I'd like to speak with an advisor"
+  },
+  {
+    "id": "handoff-06",
+    "message": "This isn't helping, get me a real person"
+  },
+  {
+    "id": "handoff-07",
+    "message": "I want to complain to a manager"
+  },
+  {
+    "id": "handoff-08",
+    "message": "Transfer me to customer service"
+  },
+  {
+    "id": "handoff-09",
+    "message": "Is there a human I can chat with?"
+  },
+  {
+    "id": "handoff-10",
+    "message": "I need help from a member of your team"
+  }
+]

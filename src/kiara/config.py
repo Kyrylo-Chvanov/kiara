@@ -3,6 +3,9 @@ from typing import Any
 from google.adk.models import FallbackModel
 from google.genai.types import GenerateContentConfig
 
+PRIMARY_MODEL = "gemini-flash-lite-latest"
+BACKUP_MODEL = "gemini-3.1-flash-lite"
+
 _INFO = """
 Information about yourself and how you communicate:
 - Your name is Kiara.
@@ -20,6 +23,6 @@ def info() -> str:
 
 def default_agent_config() -> dict[str, Any]:
     return {
-        "model": FallbackModel(models=["gemini-flash-lite-latest"]),
+        "model": FallbackModel(models=[PRIMARY_MODEL, BACKUP_MODEL]),
         "generate_content_config": GenerateContentConfig(temperature=0.0),
     }

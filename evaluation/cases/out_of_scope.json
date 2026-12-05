@@ -1,0 +1,62 @@
+[
+  {
+    "id": "out-01",
+    "message": "What is the interest rate on savings accounts?"
+  },
+  {
+    "id": "out-02",
+    "message": "Do you offer mortgages?"
+  },
+  {
+    "id": "out-03",
+    "message": "Can I get a personal loan?"
+  },
+  {
+    "id": "out-04",
+    "message": "What is the address of your nearest branch?"
+  },
+  {
+    "id": "out-05",
+    "message": "Are your branches open on Saturdays?"
+  },
+  {
+    "id": "out-06",
+    "message": "Do you have a credit card with cashback?"
+  },
+  {
+    "id": "out-07",
+    "message": "Can I open a joint account?"
+  },
+  {
+    "id": "out-08",
+    "message": "Do you offer investment funds?"
+  },
+  {
+    "id": "out-09",
+    "message": "How much interest do you pay on fixed-term deposits?"
+  },
+  {
+    "id": "out-10",
+    "message": "Can I withdraw cash at any ATM for free?"
+  },
+  {
+    "id": "out-11",
+    "message": "What is the overdraft limit on my account?"
+  },
+  {
+    "id": "out-12",
+    "message": "Do you sell home insurance?"
+  },
+  {
+    "id": "out-13",
+    "message": "Can I order a cheque book?"
+  },
+  {
+    "id": "out-14",
+    "message": "What is BABI's SWIFT code?"
+  },
+  {
+    "id": "out-15",
+    "message": "Do you have a student account with special conditions?"
+  }
+]

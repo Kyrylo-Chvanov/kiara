@@ -1,0 +1,299 @@
+[
+  {
+    "id": "faq-01",
+    "message": "How can I open an account with BABI?",
+    "facts": [
+      "10 minutes",
+      "dni|passport|photo id",
+      "address",
+      "tax"
+    ]
+  },
+  {
+    "id": "faq-02",
+    "message": "What documents do I need to open an account?",
+    "facts": [
+      "dni|passport|photo id",
+      "proof of address",
+      "tax identification"
+    ]
+  },
+  {
+    "id": "faq-03",
+    "message": "How long does it take to open an account?",
+    "facts": [
+      "10 minutes"
+    ]
+  },
+  {
+    "id": "faq-04",
+    "message": "Can I open a business account online?",
+    "facts": [
+      "business",
+      "online|app"
+    ]
+  },
+  {
+    "id": "faq-05",
+    "message": "Is there a monthly fee for the standard account?",
+    "facts": [
+      "no (monthly |maintenance )?fee|no minimum|doesn't (have|charge|require)|does not (have|charge|require)|without (a |any )?(monthly |maintenance )?fee|free of charge"
+    ]
+  },
+  {
+    "id": "faq-06",
+    "message": "How much does the Premium account cost?",
+    "facts": [
+      "12",
+      "5000"
+    ]
+  },
+  {
+    "id": "faq-07",
+    "message": "Do I need a minimum balance?",
+    "facts": [
+      "no minimum|doesn't require|does not require|doesn't have a minimum|does not have a minimum"
+    ]
+  },
+  {
+    "id": "faq-08",
+    "message": "How can I avoid paying the Premium fee?",
+    "facts": [
+      "5000"
+    ]
+  },
+  {
+    "id": "faq-09",
+    "message": "Are my deposits safe at BABI?",
+    "facts": [
+      "deposit guarantee|guarantee fund|protected"
+    ]
+  },
+  {
+    "id": "faq-10",
+    "message": "Is my money protected if the bank goes bust?",
+    "facts": [
+      "guarantee|protected"
+    ]
+  },
+  {
+    "id": "faq-11",
+    "message": "What is the daily transfer limit?",
+    "facts": [
+      "10000",
+      "2500"
+    ]
+  },
+  {
+    "id": "faq-12",
+    "message": "How much can I send with instant payments per day?",
+    "facts": [
+      "2500"
+    ]
+  },
+  {
+    "id": "faq-13",
+    "message": "Can I increase my transfer limit?",
+    "facts": [
+      "settings",
+      "limits"
+    ]
+  },
+  {
+    "id": "faq-14",
+    "message": "How long does a transfer to another Spanish bank take?",
+    "facts": [
+      "same (business )?day",
+      "15:00|3 ?pm"
+    ]
+  },
+  {
+    "id": "faq-15",
+    "message": "Are transfers between BABI accounts instant?",
+    "facts": [
+      "instant"
+    ]
+  },
+  {
+    "id": "faq-16",
+    "message": "How long do international transfers take?",
+    "facts": [
+      "1 to 3|1-3|one to three",
+      "business days"
+    ]
+  },
+  {
+    "id": "faq-17",
+    "message": "If I send a transfer at 5 pm, when does it reach another Spanish bank?",
+    "facts": [
+      "next business day"
+    ]
+  },
+  {
+    "id": "faq-18",
+    "message": "Do you charge fees for card payments abroad?",
+    "facts": [
+      "doesn't charge|does not charge|no (foreign |transaction )?fees?|free of|without (any )?fees?|0 ?%"
+    ]
+  },
+  {
+    "id": "faq-19",
+    "message": "What exchange rate do you use for payments in other currencies?",
+    "facts": [
+      "interbank"
+    ]
+  },
+  {
+    "id": "faq-20",
+    "message": "Can I pay in dollars with my card without extra fees?",
+    "facts": [
+      "doesn't charge|does not charge|no (foreign |transaction )?fees?|free of|without (any )?fees?|0 ?%"
+    ]
+  },
+  {
+    "id": "faq-21",
+    "message": "What should I do if I lose my card?",
+    "facts": [
+      "freeze",
+      "replace"
+    ]
+  },
+  {
+    "id": "faq-22",
+    "message": "How do I freeze my card in the app?",
+    "facts": [
+      "cards",
+      "freeze card"
+    ]
+  },
+  {
+    "id": "faq-23",
+    "message": "How can I block my card if it is stolen?",
+    "facts": [
+      "freeze"
+    ]
+  },
+  {
+    "id": "faq-24",
+    "message": "How do I order a replacement card?",
+    "facts": [
+      "replace card"
+    ]
+  },
+  {
+    "id": "faq-25",
+    "message": "How can I see my card PIN?",
+    "facts": [
+      "manage pin"
+    ]
+  },
+  {
+    "id": "faq-26",
+    "message": "How do I reset my online banking password?",
+    "facts": [
+      "forgot (your )?password",
+      "code"
+    ]
+  },
+  {
+    "id": "faq-27",
+    "message": "Where can I change my card PIN?",
+    "facts": [
+      "manage pin"
+    ]
+  },
+  {
+    "id": "faq-28",
+    "message": "Can I use my card before the physical one arrives?",
+    "facts": [
+      "virtual"
+    ]
+  },
+  {
+    "id": "faq-29",
+    "message": "Do I get a virtual card when I open an account?",
+    "facts": [
+      "virtual"
+    ]
+  },
+  {
+    "id": "faq-30",
+    "message": "Can I add my BABI card to Apple Pay?",
+    "facts": [
+      "apple pay|digital wallet|phone"
+    ]
+  },
+  {
+    "id": "faq-31",
+    "message": "How does BABI protect my account from fraud?",
+    "facts": [
+      "authentication|biometric|encryption|monitoring"
+    ]
+  },
+  {
+    "id": "faq-32",
+    "message": "What happens if you detect a suspicious transaction?",
+    "facts": [
+      "notification|stop|pause"
+    ]
+  },
+  {
+    "id": "faq-33",
+    "message": "Do you use two-factor authentication?",
+    "facts": [
+      "multi-factor|authentication"
+    ]
+  },
+  {
+    "id": "faq-34",
+    "message": "Is the BABI app secure?",
+    "facts": [
+      "encryption|biometric|authentication"
+    ]
+  },
+  {
+    "id": "faq-35",
+    "message": "How can I contact customer support?",
+    "facts": [
+      "600 ?000 ?000",
+      "chat",
+      "support@babibank\\.example|email"
+    ]
+  },
+  {
+    "id": "faq-36",
+    "message": "What is the customer support phone number?",
+    "facts": [
+      "600 ?000 ?000"
+    ]
+  },
+  {
+    "id": "faq-37",
+    "message": "What are the phone support hours?",
+    "facts": [
+      "7:00|7 ?am",
+      "22:00|10 ?pm"
+    ]
+  },
+  {
+    "id": "faq-38",
+    "message": "Is the in-app chat available at night?",
+    "facts": [
+      "24 hours|24/7|any time"
+    ]
+  },
+  {
+    "id": "faq-39",
+    "message": "What is BABI's support email address?",
+    "facts": [
+      "support@babibank\\.example"
+    ]
+  },
+  {
+    "id": "faq-40",
+    "message": "Can I call you at night if my card is stolen?",
+    "facts": [
+      "24 hours|24/7"
+    ]
+  }
+]

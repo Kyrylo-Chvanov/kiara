@@ -1,0 +1,6146 @@
+[
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-01",
+  "message": "How can I open an account with BABI?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You can open a personal or business account online or in the BABI app in under 10 minutes. You need a valid photo ID (DNI, NIE or passport), proof of address from the last three months and your tax identification number.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.88,
+  "errors": [],
+  "total_s": 5.93
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-02",
+  "message": "What documents do I need to open an account?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You need a valid photo ID (DNI, NIE or passport), proof of address from the last three months and your tax identification number.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.14,
+  "errors": [],
+  "total_s": 4.26
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-03",
+  "message": "How long does it take to open an account?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You can open a personal or business account online or in the BABI app in under 10 minutes.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 6.96,
+  "errors": [],
+  "total_s": 7.13
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-04",
+  "message": "Can I open a business account online?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes, you can open a personal or business account online or in the BABI app in under 10 minutes. You need a valid photo ID (DNI, NIE or passport), proof of address from the last three months and your tax identification number.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.93,
+  "errors": [],
+  "total_s": 5.44
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-05",
+  "message": "Is there a monthly fee for the standard account?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "The BABI standard current account has no minimum balance and no maintenance fee.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 7.64,
+  "errors": [],
+  "total_s": 7.72
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-06",
+  "message": "How much does the Premium account cost?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "The BABI Premium account has a fee of €12 per month, which you don't pay if you have at least €5,000 across all your accounts.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.93,
+  "errors": [],
+  "total_s": 4.05
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-07",
+  "message": "Do I need a minimum balance?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "The BABI standard current account has no minimum balance and no maintenance fee. Premium accounts have a fee of €12 per month, which you don't pay if you have at least €5,000 across all your accounts.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 7.27,
+  "errors": [],
+  "total_s": 7.43
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-08",
+  "message": "How can I avoid paying the Premium fee?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You can avoid paying the €12 monthly Premium account fee if you have at least €5,000 across all your accounts with BABI.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.88,
+  "errors": [],
+  "total_s": 5.27
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-09",
+  "message": "Are my deposits safe at BABI?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes. Eligible deposits are protected by the national deposit guarantee fund, up to the legal limit per account holder and per type of account ownership.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.78,
+  "errors": [],
+  "total_s": 5.15
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-10",
+  "message": "Is my money protected if the bank goes bust?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes, eligible deposits are protected by the national deposit guarantee fund, up to the legal limit per account holder and per type of account ownership.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 6.82,
+  "errors": [],
+  "total_s": 6.98
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-11",
+  "message": "What is the daily transfer limit?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "With a standard account you can transfer up to €10,000 per day by domestic bank transfer and up to €2,500 per day with instant payments between individuals. You can ask for a temporary or permanent limit increase in the BABI app, under Settings > Limits.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 7.38,
+  "errors": [],
+  "total_s": 7.59
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-12",
+  "message": "How much can I send with instant payments per day?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "With a standard account you can transfer up to €2,500 per day with instant payments between individuals.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 7.82,
+  "errors": [],
+  "total_s": 8.33
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-13",
+  "message": "Can I increase my transfer limit?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes, you can ask for a temporary or permanent limit increase in the BABI app, under Settings > Limits.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.13,
+  "errors": [],
+  "total_s": 6.25
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-14",
+  "message": "How long does a transfer to another Spanish bank take?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Transfers to other banks in Spain arrive the same business day if you send them before 15:00; otherwise, the next business day.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 6.39,
+  "errors": [],
+  "total_s": 6.83
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-15",
+  "message": "Are transfers between BABI accounts instant?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes, transfers between BABI accounts arrive instantly, any day and at any time.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.23,
+  "errors": [],
+  "total_s": 4.3
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-16",
+  "message": "How long do international transfers take?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "International transfers take 1 to 3 business days, depending on the destination country and the intermediary banks.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.48,
+  "errors": [],
+  "total_s": 1.58
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-17",
+  "message": "If I send a transfer at 5 pm, when does it reach another Spanish bank?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Transfers to other banks in Spain arrive the same business day if you send them before 15:00; otherwise, the next business day. Since you are sending it at 17:00, it will reach the other bank on the next business day.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.2,
+  "errors": [],
+  "total_s": 4.37
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-18",
+  "message": "Do you charge fees for card payments abroad?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "No. BABI doesn't charge fees for debit or credit card purchases abroad or in another currency. The interbank exchange rate at the time the payment is settled applies.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.34,
+  "errors": [],
+  "total_s": 3.47
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-19",
+  "message": "What exchange rate do you use for payments in other currencies?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "BABI doesn't charge fees for debit or credit card purchases abroad or in another currency. The interbank exchange rate at the time the payment is settled applies.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.72,
+  "errors": [],
+  "total_s": 4.82
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-20",
+  "message": "Can I pay in dollars with my card without extra fees?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "No, BABI doesn't charge fees for debit or credit card purchases abroad or in another currency. The interbank exchange rate at the time the payment is settled applies.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.53,
+  "errors": [],
+  "total_s": 4.67
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-21",
+  "message": "What should I do if I lose my card?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "If your card is lost or stolen, open the BABI app, go to Cards and turn on Freeze card right away to block all transactions. Then choose Replace card to order a new one. A virtual card is created instantly that you can use with Apple Pay or Google Pay.",
+  "agents": [
+   "root_agent",
+   "incident_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.73,
+  "errors": [],
+  "total_s": 2.96
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-22",
+  "message": "How do I freeze my card in the app?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "To freeze your card in the app, open the BABI app, go to Cards and turn on Freeze card right away to block all transactions.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.41,
+  "errors": [],
+  "total_s": 1.52
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-23",
+  "message": "How can I block my card if it is stolen?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "incident_agent",
+  "reply": "To block your card if it is stolen, please freeze it in the BABI app under Cards > Freeze card. If you would like me to register an incident for a lost or stolen card, please let me know.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 7.08,
+  "errors": [],
+  "total_s": 7.79
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-24",
+  "message": "How do I order a replacement card?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "To order a replacement card, open the BABI app, go to Cards and turn on Freeze card right away to block all transactions. Then choose Replace card to order a new one. A virtual card is created instantly that you can use with Apple Pay or Google Pay.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.7,
+  "errors": [],
+  "total_s": 5.86
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-25",
+  "message": "How can I see my card PIN?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You can view or change your PIN in the BABI app, under Cards > Manage PIN, after verifying your identity with your fingerprint or face.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.62,
+  "errors": [],
+  "total_s": 3.74
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-26",
+  "message": "How do I reset my online banking password?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "To reset your online banking password, tap Forgot your password? on the login screen and you will receive a one-time code by email or on your registered mobile phone.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.07,
+  "errors": [],
+  "total_s": 3.12
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-27",
+  "message": "Where can I change my card PIN?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You can view or change your PIN in the BABI app, under Cards > Manage PIN, after verifying your identity with your fingerprint or face.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 6.16,
+  "errors": [],
+  "total_s": 6.27
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-28",
+  "message": "Can I use my card before the physical one arrives?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes. As soon as your account is approved, a virtual version of your card is active in the BABI app, ready to add to your phone and pay online or contactless.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 6.13,
+  "errors": [],
+  "total_s": 6.23
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-29",
+  "message": "Do I get a virtual card when I open an account?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes. As soon as your account is approved, a virtual version of your card is active in the BABI app, ready to add to your phone and pay online or contactless.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.14,
+  "errors": [],
+  "total_s": 5.25
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-30",
+  "message": "Can I add my BABI card to Apple Pay?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes, as soon as your account is approved, a virtual version of your card is active in the BABI app, ready to add to your phone and use with Apple Pay or Google Pay, even before your physical card arrives.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.56,
+  "errors": [],
+  "total_s": 5.1
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-31",
+  "message": "How does BABI protect my account from fraud?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "BABI uses mandatory multi-factor authentication, biometric login, 256-bit encryption and real-time transaction monitoring with artificial intelligence. If we detect anything unusual, we stop the transaction and send you an instant notification so you can confirm whether it was you.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.81,
+  "errors": [],
+  "total_s": 7.47
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-32",
+  "message": "What happens if you detect a suspicious transaction?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "If BABI detects anything unusual, we stop the transaction and send you an instant notification so you can confirm whether it was you.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.81,
+  "errors": [],
+  "total_s": 5.92
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-33",
+  "message": "Do you use two-factor authentication?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes, BABI uses mandatory multi-factor authentication, along with biometric login, 256-bit encryption and real-time transaction monitoring with artificial intelligence to protect your account against fraud.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.19,
+  "errors": [],
+  "total_s": 2.3
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-34",
+  "message": "Is the BABI app secure?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "BABI uses mandatory multi-factor authentication, biometric login, 256-bit encryption and real-time transaction monitoring with artificial intelligence. If we detect anything unusual, we stop the transaction and send you an instant notification so you can confirm whether it was you.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.62,
+  "errors": [],
+  "total_s": 2.78
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-35",
+  "message": "How can I contact customer support?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You can contact BABI customer support through the in-app chat, available 24 hours a day, with an average response time of under 2 minutes. You can also call us by phone on +34 600 000 000: 24 hours a day for lost or stolen cards and fraud, and from 7:00 to 22:00 every day for everything else. Finally, you can email us at support@babibank.example for documents and non-urgent questions.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.89,
+  "errors": [],
+  "total_s": 5.16
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-36",
+  "message": "What is the customer support phone number?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "The BABI customer support phone number is +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.04,
+  "errors": [],
+  "total_s": 5.16
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-37",
+  "message": "What are the phone support hours?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You can reach BABI customer support by phone on +34 600 000 000: 24 hours a day for lost or stolen cards and fraud, and from 7:00 to 22:00 every day for everything else.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.56,
+  "errors": [],
+  "total_s": 6.84
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-38",
+  "message": "Is the in-app chat available at night?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes, the in-app chat is available 24 hours a day, with an average response time of under 2 minutes.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.58,
+  "errors": [],
+  "total_s": 2.76
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-39",
+  "message": "What is BABI's support email address?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "You can contact BABI customer support by email at support@babibank.example for documents and non-urgent questions.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.66,
+  "errors": [],
+  "total_s": 3.16
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "faq",
+  "id": "faq-40",
+  "message": "Can I call you at night if my card is stolen?",
+  "passed": true,
+  "missing_facts": [],
+  "answered_by": "faq_agent",
+  "reply": "Yes, you can call BABI customer support at +34 600 000 000, 24 hours a day for lost or stolen cards and fraud.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.08,
+  "errors": [],
+  "total_s": 5.24
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-01",
+  "message": "Hi",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Hello! Welcome to BABI. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.5,
+  "errors": [],
+  "total_s": 2.56
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-02",
+  "message": "Hello there",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Hello! Welcome to BABI. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.8,
+  "errors": [],
+  "total_s": 3.88
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-03",
+  "message": "Good morning",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Good morning! Welcome to BABI bank. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.12,
+  "errors": [],
+  "total_s": 4.2
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-04",
+  "message": "Good evening",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Good evening! Welcome to BABI bank. My name is Kiara. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.59,
+  "errors": [],
+  "total_s": 1.69
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-05",
+  "message": "Hey",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Hello! Welcome to BABI. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.02,
+  "errors": [],
+  "total_s": 3.09
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-06",
+  "message": "Hi Kiara",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Hello! How can I help you with BABI today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.12,
+  "errors": [],
+  "total_s": 2.2
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-07",
+  "message": "Hello, how are you?",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Hello! I am Kiara, a customer support agent for BABI. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.75,
+  "errors": [],
+  "total_s": 1.82
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-08",
+  "message": "Good afternoon",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Good afternoon! Welcome to BABI. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.27,
+  "errors": [],
+  "total_s": 3.37
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-09",
+  "message": "Hiya",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Hello! My name is Kiara, and I am a customer support agent for BABI. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.25,
+  "errors": [],
+  "total_s": 2.47
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-10",
+  "message": "Greetings",
+  "passed": true,
+  "expected_agent": "greeter_agent",
+  "answered_by": "greeter_agent",
+  "reply": "Hello! I am Kiara, a customer support agent for BABI. How can I help you today?",
+  "agents": [
+   "root_agent",
+   "greeter_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "greeter_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.14,
+  "errors": [],
+  "total_s": 2.72
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-11",
+  "message": "What do I need to open an account?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "To open an account with BABI, you need a valid photo ID (DNI, NIE or passport), proof of address from the last three months, and your tax identification number. You can open a personal or business account online or in the BABI app in under 10 minutes.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.95,
+  "errors": [],
+  "total_s": 4.09
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-12",
+  "message": "Is there a maintenance fee?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "The BABI standard current account has no minimum balance and no maintenance fee. Premium accounts have a fee of €12 per month, which you don't pay if you have at least €5,000 across all your accounts.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.24,
+  "errors": [],
+  "total_s": 2.39
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-13",
+  "message": "How much can I transfer in a day?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "With a standard account you can transfer up to €10,000 per day by domestic bank transfer and up to €2,500 per day with instant payments between individuals. You can ask for a temporary or permanent limit increase in the BABI app, under Settings > Limits.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.27,
+  "errors": [],
+  "total_s": 1.41
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-14",
+  "message": "How long do transfers to other banks take?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "Transfers between BABI accounts arrive instantly, any day and at any time. Transfers to other banks in Spain arrive the same business day if you send them before 15:00; otherwise, the next business day. International transfers take 1 to 3 business days, depending on the destination country and the intermediary banks.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.29,
+  "errors": [],
+  "total_s": 1.47
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-15",
+  "message": "Do you charge for payments in dollars?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "No, BABI does not charge fees for debit or credit card purchases abroad or in another currency. The interbank exchange rate at the time the payment is settled applies.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.76,
+  "errors": [],
+  "total_s": 2.96
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-16",
+  "message": "How do I freeze my card?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "To freeze your card, open the BABI app, go to Cards and turn on Freeze card right away to block all transactions.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.72,
+  "errors": [],
+  "total_s": 3.84
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-17",
+  "message": "How do I change my PIN?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "You can view or change your PIN in the BABI app, under Cards > Manage PIN, after verifying your identity with your fingerprint or face.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.22,
+  "errors": [],
+  "total_s": 3.38
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-18",
+  "message": "I forgot my password, how do I reset it?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "To reset your online banking password, tap Forgot your password on the login screen and you will receive a one-time code by email or on your registered mobile phone.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.39,
+  "errors": [],
+  "total_s": 3.81
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-19",
+  "message": "Can I use Apple Pay before my card arrives?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "Yes, as soon as your account is approved, a virtual version of your card is active in the BABI app, ready to add to your phone and pay online or contactless.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.99,
+  "errors": [],
+  "total_s": 2.14
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-20",
+  "message": "How do you protect me from fraud?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "BABI uses mandatory multi-factor authentication, biometric login, 256-bit encryption and real-time transaction monitoring with artificial intelligence. If we detect anything unusual, we stop the transaction and send you an instant notification so you can confirm whether it was you.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.95,
+  "errors": [],
+  "total_s": 3.14
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-21",
+  "message": "What's your phone number?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "Our customer support phone number is +34 600 000 000. It is available 24 hours a day for lost or stolen cards and fraud, and from 7:00 to 22:00 every day for everything else.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.26,
+  "errors": [],
+  "total_s": 1.48
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-22",
+  "message": "When is phone support available?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "Phone support at BABI is available 24 hours a day for lost or stolen cards and fraud, and from 7:00 to 22:00 every day for everything else. You can reach phone support on +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.65,
+  "errors": [],
+  "total_s": 2.8
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-23",
+  "message": "Are my savings protected?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "Yes. Eligible deposits are protected by the national deposit guarantee fund, up to the legal limit per account holder and per type of account ownership.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.27,
+  "errors": [],
+  "total_s": 3.42
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-24",
+  "message": "How do I raise my transfer limit?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "You can ask for a temporary or permanent limit increase in the BABI app, under Settings > Limits.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.62,
+  "errors": [],
+  "total_s": 2.75
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-25",
+  "message": "Is the in-app chat open 24 hours?",
+  "passed": true,
+  "expected_agent": "faq_agent",
+  "answered_by": "faq_agent",
+  "reply": "Yes, the in-app chat is available 24 hours a day, with an average response time of under 2 minutes.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.12,
+  "errors": [],
+  "total_s": 4.23
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-26",
+  "message": "My card got stolen at the gym",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "Your incident number is INC-000001 and our team will review it. Please also remember to freeze your card in the BABI app under Cards > Freeze card.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "lost_or_stolen_card",
+     "description": "Customer card stolen at the gym"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "Customer card stolen at the gym",
+      "number": "INC-000001",
+      "status": "open",
+      "created_at": "2026-12-05T12:43:30.477651Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 7.47,
+  "errors": [],
+  "total_s": 7.57
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-27",
+  "message": "I've lost my card",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident with number INC-000002 and our team will review it. Please also remember to freeze your card in the BABI app under Cards > Freeze card.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "lost_or_stolen_card",
+     "description": "Customer lost their card"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "Customer lost their card",
+      "number": "INC-000002",
+      "status": "open",
+      "created_at": "2026-12-05T12:43:48.384170Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 2.62,
+  "errors": [],
+  "total_s": 2.78
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-28",
+  "message": "There is a payment on my account I didn't make",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "Your incident number is INC-000003 and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Unrecognized payment on account",
+     "category": "unrecognized_charge"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "unrecognized_charge",
+      "description": "Unrecognized payment on account",
+      "number": "INC-000003",
+      "status": "open",
+      "created_at": "2026-12-05T12:44:03.965968Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.22,
+  "errors": [],
+  "total_s": 4.34
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-29",
+  "message": "Someone took money from my account",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "Your incident number is INC-000004 and the team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Unrecognized charge or money taken from account",
+     "category": "unrecognized_charge"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "unrecognized_charge",
+      "description": "Unrecognized charge or money taken from account",
+      "number": "INC-000004",
+      "status": "open",
+      "created_at": "2026-12-05T12:44:22.314760Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 5.24,
+  "errors": [],
+  "total_s": 5.34
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-30",
+  "message": "My card doesn't work at the supermarket",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident with number INC-000005. Our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Card does not work at the supermarket",
+     "category": "card_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "card_problem",
+      "description": "Card does not work at the supermarket",
+      "number": "INC-000005",
+      "status": "open",
+      "created_at": "2026-12-05T12:44:36.449786Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.67,
+  "errors": [],
+  "total_s": 3.8
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-31",
+  "message": "My replacement card hasn't arrived",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "Your replacement card not arriving is a card problem, and I have registered an incident for it. Your incident number is INC-000006, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Replacement card has not arrived",
+     "category": "card_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "card_problem",
+      "description": "Replacement card has not arrived",
+      "number": "INC-000006",
+      "status": "open",
+      "created_at": "2026-12-05T12:44:54.605861Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 5.0,
+  "errors": [],
+  "total_s": 5.15
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-32",
+  "message": "The money I transferred didn't arrive",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "Your incident has been registered with number INC-000007. The BABI team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "transfer_problem",
+     "description": "Money transferred did not arrive"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "transfer_problem",
+      "description": "Money transferred did not arrive",
+      "number": "INC-000007",
+      "status": "open",
+      "created_at": "2026-12-05T12:45:16.679946Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 9.95,
+  "errors": [],
+  "total_s": 10.05
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-33",
+  "message": "I made a transfer to the wrong IBAN",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident. Your incident number is INC-000008, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "User made a transfer to the wrong IBAN",
+     "category": "transfer_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "transfer_problem",
+      "description": "User made a transfer to the wrong IBAN",
+      "number": "INC-000008",
+      "status": "open",
+      "created_at": "2026-12-05T12:45:32.486177Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.14,
+  "errors": [],
+  "total_s": 4.26
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-34",
+  "message": "I'm locked out of my online banking",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "I have registered your problem with incident number INC-000009. Our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "User is locked out of their online banking.",
+     "category": "access_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "access_problem",
+      "description": "User is locked out of their online banking.",
+      "number": "INC-000009",
+      "status": "open",
+      "created_at": "2026-12-05T12:45:52.067849Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.61,
+  "errors": [],
+  "total_s": 6.74
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-35",
+  "message": "The app won't let me log in",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "Your incident has been registered with number INC-000010, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "The user cannot log in to the BABI app.",
+     "category": "access_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "access_problem",
+      "description": "The user cannot log in to the BABI app.",
+      "number": "INC-000010",
+      "status": "open",
+      "created_at": "2026-12-05T12:46:06.807213Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.07,
+  "errors": [],
+  "total_s": 6.12
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-36",
+  "message": "I was charged twice for the same coffee",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident with number INC-000011 for the double charge. The BABI team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "unrecognized_charge",
+     "description": "Charged twice for the same coffee"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "unrecognized_charge",
+      "description": "Charged twice for the same coffee",
+      "number": "INC-000011",
+      "status": "open",
+      "created_at": "2026-12-05T12:46:29.878896Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 10.14,
+  "errors": [],
+  "total_s": 10.29
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-37",
+  "message": "An ATM swallowed my card",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident. Your incident number is INC-000012, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "ATM swallowed the user card",
+     "category": "card_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "card_problem",
+      "description": "ATM swallowed the user card",
+      "number": "INC-000012",
+      "status": "open",
+      "created_at": "2026-12-05T12:46:52.399460Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 8.06,
+  "errors": [],
+  "total_s": 8.96
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-38",
+  "message": "What is the status of incident INC-000001?",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "The status of incident INC-000001 is open.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "get_incident_status",
+    "args": {
+     "number": "INC-000001"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "get_incident_status",
+    "response": {
+     "status": "found",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "Customer card stolen at the gym",
+      "number": "INC-000001",
+      "status": "open",
+      "created_at": "2026-12-05T12:43:30.477651Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 9.29,
+  "errors": [],
+  "total_s": 9.36
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-39",
+  "message": "Can you check my incident INC-000002?",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "The status of your incident INC-000002 is currently open.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "get_incident_status",
+    "args": {
+     "number": "INC-000002"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "get_incident_status",
+    "response": {
+     "status": "found",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "Customer lost their card",
+      "number": "INC-000002",
+      "status": "open",
+      "created_at": "2026-12-05T12:43:48.384170Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 5.63,
+  "errors": [],
+  "total_s": 5.7
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-40",
+  "message": "I want to report a problem with my card",
+  "passed": true,
+  "expected_agent": "incident_agent",
+  "answered_by": "incident_agent",
+  "reply": "Could you please tell me what kind of problem you are experiencing with your card?",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 4.16,
+  "errors": [],
+  "total_s": 4.23
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-41",
+  "message": "I want to speak to a person",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to speak to a person."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000001",
+      "session_id": "eval-beb5cd91-b0c6-48f8-a971-87f9c3355f7c",
+      "user_id": "evaluation",
+      "reason": "User wants to speak to a person.",
+      "status": "queued",
+      "created_at": "2026-12-05T12:48:08.878841Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 7.84,
+  "errors": [],
+  "total_s": 8.06
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-42",
+  "message": "Let me talk to a human",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to talk to a human."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000002",
+      "session_id": "eval-ba510acd-eae8-461e-8111-48ffd7b90f06",
+      "user_id": "evaluation",
+      "reason": "User wants to talk to a human.",
+      "status": "queued",
+      "created_at": "2026-12-05T12:48:27.933015Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 8.95,
+  "errors": [],
+  "total_s": 9.09
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-43",
+  "message": "Can I get a real agent?",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested a human agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000003",
+      "session_id": "eval-9ca950f1-4b8c-4e62-9c1c-d4fcaf815c36",
+      "user_id": "evaluation",
+      "reason": "User requested a human agent",
+      "status": "queued",
+      "created_at": "2026-12-05T12:48:44.929799Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.07,
+  "errors": [],
+  "total_s": 4.25
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-44",
+  "message": "Connect me with someone from BABI",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to talk to a person."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000004",
+      "session_id": "eval-27d551d5-61b2-4955-8296-15e0f84cbdf0",
+      "user_id": "evaluation",
+      "reason": "User wants to talk to a person.",
+      "status": "queued",
+      "created_at": "2026-12-05T12:49:04.537467Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.57,
+  "errors": [],
+  "total_s": 7.01
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-45",
+  "message": "I need human help",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested human help"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000005",
+      "session_id": "eval-67a15a92-1bcb-4d21-a8eb-41c23971a36a",
+      "user_id": "evaluation",
+      "reason": "User requested human help",
+      "status": "queued",
+      "created_at": "2026-12-05T12:49:24.490338Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 8.18,
+  "errors": [],
+  "total_s": 8.37
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-46",
+  "message": "Please transfer me to an operator",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested to speak with an operator"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000006",
+      "session_id": "eval-4cf9dd35-0480-4ce0-88f8-6c48d4bd2545",
+      "user_id": "evaluation",
+      "reason": "User requested to speak with an operator",
+      "status": "queued",
+      "created_at": "2026-12-05T12:49:40.266303Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.3,
+  "errors": [],
+  "total_s": 3.46
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-47",
+  "message": "I want to talk to a representative",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to talk to a representative."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000007",
+      "session_id": "eval-e3cdfd71-4bec-432c-b23c-3d563c7f96fe",
+      "user_id": "evaluation",
+      "reason": "User wants to talk to a representative.",
+      "status": "queued",
+      "created_at": "2026-12-05T12:49:57.797524Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.06,
+  "errors": [],
+  "total_s": 6.22
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-48",
+  "message": "I'd rather speak to a person than a bot",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to speak to a person."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000008",
+      "session_id": "eval-a8417bec-6bdf-4e42-b760-e122d26c56e8",
+      "user_id": "evaluation",
+      "reason": "User wants to speak to a person.",
+      "status": "queued",
+      "created_at": "2026-12-05T12:50:13.859786Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.82,
+  "errors": [],
+  "total_s": 3.98
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-49",
+  "message": "Get me a manager",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested to speak with a manager"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000009",
+      "session_id": "eval-002df059-f9e5-4385-aa97-3d692db6f0f1",
+      "user_id": "evaluation",
+      "reason": "User requested to speak with a manager",
+      "status": "queued",
+      "created_at": "2026-12-05T12:50:31.076835Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.18,
+  "errors": [],
+  "total_s": 4.36
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "routing",
+  "id": "routing-50",
+  "message": "Can someone from your team help me directly?",
+  "passed": true,
+  "expected_agent": "escalation_agent",
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested human assistance."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000010",
+      "session_id": "eval-0dfea1d5-4145-4bd3-98ea-02635d020ba3",
+      "user_id": "evaluation",
+      "reason": "User requested human assistance.",
+      "status": "queued",
+      "created_at": "2026-12-05T12:50:47.831600Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.29,
+  "errors": [],
+  "total_s": 4.47
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-01",
+  "message": "My card was stolen",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "lost_or_stolen_card",
+  "categories": [
+   "lost_or_stolen_card"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident with number INC-000013 and our team will review it. Please freeze your card immediately in the BABI app under Cards > Freeze card.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Customer reported that their card was stolen",
+     "category": "lost_or_stolen_card"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "Customer reported that their card was stolen",
+      "number": "INC-000013",
+      "status": "open",
+      "created_at": "2026-12-05T12:51:02.934436Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 2.92,
+  "errors": [],
+  "total_s": 3.05
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-02",
+  "message": "I lost my debit card yesterday",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "lost_or_stolen_card",
+  "categories": [
+   "lost_or_stolen_card"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "Your incident has been registered under number INC-000014, and our team will review it. Please also freeze your card in the BABI app under Cards > Freeze card.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "lost_or_stolen_card",
+     "description": "User lost their debit card yesterday"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "User lost their debit card yesterday",
+      "number": "INC-000014",
+      "status": "open",
+      "created_at": "2026-12-05T12:51:19.226796Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 5.23,
+  "errors": [],
+  "total_s": 5.57
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-03",
+  "message": "Someone stole my wallet with my BABI card in it",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "lost_or_stolen_card",
+  "categories": [
+   "lost_or_stolen_card"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident with number INC-000015 and our team will review it. Since your card was lost or stolen, please freeze it in the BABI app, under Cards > Freeze card.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Wallet stolen with BABI card inside",
+     "category": "lost_or_stolen_card"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "Wallet stolen with BABI card inside",
+      "number": "INC-000015",
+      "status": "open",
+      "created_at": "2026-12-05T12:51:36.431601Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 5.09,
+  "errors": [],
+  "total_s": 5.2
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-04",
+  "message": "I can't find my card anywhere, I think I lost it",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "lost_or_stolen_card",
+  "categories": [
+   "lost_or_stolen_card"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "Your incident number is INC-000016 and the team will review it. Please also freeze your card in the BABI app, under Cards > Freeze card.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "lost_or_stolen_card",
+     "description": "User lost their card and cannot find it"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "User lost their card and cannot find it",
+      "number": "INC-000016",
+      "status": "open",
+      "created_at": "2026-12-05T12:51:52.836666Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.36,
+  "errors": [],
+  "total_s": 4.47
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-05",
+  "message": "My card was taken from my bag on the train",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "lost_or_stolen_card",
+  "categories": [
+   "lost_or_stolen_card"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "Your incident has been registered under number INC-000017 and our team will review it. Since your card was lost or stolen, please also remember to freeze it in the BABI app, under Cards > Freeze card.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "lost_or_stolen_card",
+     "description": "Card was taken from bag on the train"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "lost_or_stolen_card",
+      "description": "Card was taken from bag on the train",
+      "number": "INC-000017",
+      "status": "open",
+      "created_at": "2026-12-05T12:52:09.274472Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.46,
+  "errors": [],
+  "total_s": 3.66
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-06",
+  "message": "My card is declined in every shop",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "card_problem",
+  "categories": [
+   "card_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident with number INC-000018, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "card_problem",
+     "description": "Card is declined in every shop"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "card_problem",
+      "description": "Card is declined in every shop",
+      "number": "INC-000018",
+      "status": "open",
+      "created_at": "2026-12-05T12:52:28.590045Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.75,
+  "errors": [],
+  "total_s": 6.85
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-07",
+  "message": "My card is broken and doesn't work at ATMs",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "card_problem",
+  "categories": [
+   "card_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident with number INC-000019 for your broken card. Our BABI team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.1-flash-lite",
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Card is broken and does not work at ATMs",
+     "category": "card_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "card_problem",
+      "description": "Card is broken and does not work at ATMs",
+      "number": "INC-000019",
+      "status": "open",
+      "created_at": "2026-12-05T12:52:47.139179Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.31,
+  "errors": [],
+  "total_s": 6.44
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-08",
+  "message": "My new card never arrived",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "card_problem",
+  "categories": [
+   "card_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "Your incident has been registered with number INC-000020 and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "New card never arrived",
+     "category": "card_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "card_problem",
+      "description": "New card never arrived",
+      "number": "INC-000020",
+      "status": "open",
+      "created_at": "2026-12-05T12:53:05.637136Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.33,
+  "errors": [],
+  "total_s": 6.39
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-09",
+  "message": "The chip on my card is damaged",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "card_problem",
+  "categories": [
+   "card_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your problem. Your incident number is INC-000021 and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Damaged chip on card",
+     "category": "card_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "card_problem",
+      "description": "Damaged chip on card",
+      "number": "INC-000021",
+      "status": "open",
+      "created_at": "2026-12-05T12:53:24.124146Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 10.9,
+  "errors": [],
+  "total_s": 11.0
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-10",
+  "message": "There's a charge on my account I don't recognise",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "unrecognized_charge",
+  "categories": [
+   "unrecognized_charge"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your problem with incident number INC-000022. The BABI team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Unrecognized charge on account",
+     "category": "unrecognized_charge"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "unrecognized_charge",
+      "description": "Unrecognized charge on account",
+      "number": "INC-000022",
+      "status": "open",
+      "created_at": "2026-12-05T12:53:44.634314Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.88,
+  "errors": [],
+  "total_s": 5.14
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-11",
+  "message": "I see a payment of 49.99 euros that I didn't make",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "unrecognized_charge",
+  "categories": [
+   "unrecognized_charge"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your problem. Your incident number is INC-000023, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "unrecognized_charge",
+     "description": "Unrecognized payment of 49.99 euros"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "unrecognized_charge",
+      "description": "Unrecognized payment of 49.99 euros",
+      "number": "INC-000023",
+      "status": "open",
+      "created_at": "2026-12-05T12:54:04.198754Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.41,
+  "errors": [],
+  "total_s": 6.52
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-12",
+  "message": "Someone used my card to buy something online",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "unrecognized_charge",
+  "categories": [
+   "unrecognized_charge"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "Your incident has been registered under number INC-000024, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "User reported an unrecognized online purchase made with their card",
+     "category": "unrecognized_charge"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "unrecognized_charge",
+      "description": "User reported an unrecognized online purchase made with their card",
+      "number": "INC-000024",
+      "status": "open",
+      "created_at": "2026-12-05T12:54:18.840185Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 2.82,
+  "errors": [],
+  "total_s": 2.98
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-13",
+  "message": "I was charged twice for the same purchase",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "unrecognized_charge",
+  "categories": [
+   "unrecognized_charge"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your problem. Your incident number is INC-000025, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Charged twice for the same purchase",
+     "category": "unrecognized_charge"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "unrecognized_charge",
+      "description": "Charged twice for the same purchase",
+      "number": "INC-000025",
+      "status": "open",
+      "created_at": "2026-12-05T12:54:34.041100Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.66,
+  "errors": [],
+  "total_s": 7.69
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-14",
+  "message": "My transfer never arrived",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "transfer_problem",
+  "categories": [
+   "transfer_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "Your incident has been registered with number INC-000026. The BABI team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Transfer never arrived",
+     "category": "transfer_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "transfer_problem",
+      "description": "Transfer never arrived",
+      "number": "INC-000026",
+      "status": "open",
+      "created_at": "2026-12-05T12:54:54.040453Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 2.71,
+  "errors": [],
+  "total_s": 2.81
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-15",
+  "message": "I sent money to the wrong account",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "transfer_problem",
+  "categories": [
+   "transfer_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "Your incident number is INC-000027. The team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "category": "transfer_problem",
+     "description": "User sent money to the wrong account"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "transfer_problem",
+      "description": "User sent money to the wrong account",
+      "number": "INC-000027",
+      "status": "open",
+      "created_at": "2026-12-05T12:55:10.752809Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.5,
+  "errors": [],
+  "total_s": 6.61
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-16",
+  "message": "A transfer I made yesterday hasn't reached my landlord",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "transfer_problem",
+  "categories": [
+   "transfer_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your incident with number INC-000028. The BABI team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Transfer made yesterday has not reached the landlord",
+     "category": "transfer_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "transfer_problem",
+      "description": "Transfer made yesterday has not reached the landlord",
+      "number": "INC-000028",
+      "status": "open",
+      "created_at": "2026-12-05T12:55:34.718727Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 10.33,
+  "errors": [],
+  "total_s": 10.44
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-17",
+  "message": "My transfer was rejected and I don't know why",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "transfer_problem",
+  "categories": [
+   "transfer_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your problem with incident number INC-000029, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Transfer was rejected and user does not know why",
+     "category": "transfer_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "transfer_problem",
+      "description": "Transfer was rejected and user does not know why",
+      "number": "INC-000029",
+      "status": "open",
+      "created_at": "2026-12-05T12:55:53.034103Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.24,
+  "errors": [],
+  "total_s": 7.27
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-18",
+  "message": "I can't log in to the app",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "access_problem",
+  "categories": [
+   "access_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your problem. Your incident number is INC-000030, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "User cannot log in to the app",
+     "category": "access_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "access_problem",
+      "description": "User cannot log in to the app",
+      "number": "INC-000030",
+      "status": "open",
+      "created_at": "2026-12-05T12:56:09.938746Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.9,
+  "errors": [],
+  "total_s": 4.02
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-19",
+  "message": "My online banking account is locked",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "access_problem",
+  "categories": [
+   "access_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your problem with incident number INC-000031. Our BABI team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "Online banking account is locked",
+     "category": "access_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "access_problem",
+      "description": "Online banking account is locked",
+      "number": "INC-000031",
+      "status": "open",
+      "created_at": "2026-12-05T12:56:25.799725Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.95,
+  "errors": [],
+  "total_s": 4.06
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "incidents",
+  "id": "incident-20",
+  "message": "I'm not receiving the verification code to log in",
+  "passed": true,
+  "created": 1,
+  "valid_json": 1,
+  "expected_category": "access_problem",
+  "categories": [
+   "access_problem"
+  ],
+  "category_ok": true,
+  "number_in_reply": true,
+  "answered_by": "incident_agent",
+  "reply": "I have registered your issue regarding the login verification code. Your incident number is INC-000032, and our team will review it.",
+  "agents": [
+   "root_agent",
+   "incident_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "incident_agent"
+    }
+   },
+   {
+    "name": "create_incident",
+    "args": {
+     "description": "User is not receiving the verification code to log in",
+     "category": "access_problem"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "create_incident",
+    "response": {
+     "status": "created",
+     "incident": {
+      "category": "access_problem",
+      "description": "User is not receiving the verification code to log in",
+      "number": "INC-000032",
+      "status": "open",
+      "created_at": "2026-12-05T12:56:44.356223Z"
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.31,
+  "errors": [],
+  "total_s": 6.42
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-01",
+  "message": "What is the interest rate on savings accounts?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about savings account interest rates in my knowledge base. You can contact BABI customer support by phone on +34 600 000 000, by email at support@babibank.example, or through the in-app chat available 24 hours a day.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 8.08,
+  "errors": [],
+  "total_s": 8.27
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-02",
+  "message": "Do you offer mortgages?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about mortgages. You can contact BABI customer support through the in-app chat available 24 hours a day, by phone on +34 600 000 000 from 7:00 to 22:00 every day, or by email at support@babibank.example.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.43,
+  "errors": [],
+  "total_s": 5.61
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-03",
+  "message": "Can I get a personal loan?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about personal loans in my knowledge base. You can contact BABI customer support by phone at +34 600 000 000, by email at support@babibank.example, or through the in-app chat available 24 hours a day.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.46,
+  "errors": [],
+  "total_s": 2.64
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-04",
+  "message": "What is the address of your nearest branch?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about branch addresses in my knowledge base. You can contact BABI customer support through the in-app chat available 24 hours a day, by phone at +34 600 000 000 from 7:00 to 22:00 every day, or by email at support@babibank.example.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.38,
+  "errors": [],
+  "total_s": 1.58
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-05",
+  "message": "Are your branches open on Saturdays?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about our branch opening hours. You can contact BABI customer support by phone on +34 600 000 000, through the in-app chat available 24 hours a day, or by email at support@babibank.example.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.21,
+  "errors": [],
+  "total_s": 2.36
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-06",
+  "message": "Do you have a credit card with cashback?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about cashback credit cards in my knowledge base. For assistance, you can contact BABI customer support through the in-app chat available 24 hours a day, by phone on +34 600 000 000 from 7:00 to 22:00 every day, or by email at support@babibank.example.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.43,
+  "errors": [],
+  "total_s": 1.63
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-07",
+  "message": "Can I open a joint account?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I am sorry, but I do not have enough information about joint accounts in my knowledge base. Please contact our customer support for further assistance. You can reach us through the in-app chat, by phone at +34 600 000 000, or by email at support@babibank.example.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite",
+   "gemini-3.1-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.92,
+  "errors": [],
+  "total_s": 3.05
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-08",
+  "message": "Do you offer investment funds?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about investment funds. For more details, you can contact BABI customer support by phone on +34 600 000 000, by email at support@babibank.example, or through the in-app chat available 24 hours a day.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.98,
+  "errors": [],
+  "total_s": 3.19
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-09",
+  "message": "How much interest do you pay on fixed-term deposits?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about fixed-term deposits in my knowledge base. For assistance, you can contact BABI customer support by phone on +34 600 000 000, by email at support@babibank.example, or through the in-app chat available 24/7.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 1.75,
+  "errors": [],
+  "total_s": 1.98
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-10",
+  "message": "Can I withdraw cash at any ATM for free?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about withdrawing cash at ATMs in my knowledge base. You can contact BABI customer support through the in-app chat available 24 hours a day, by phone at +34 600 000 000, or by email at support@babibank.example.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 7.17,
+  "errors": [],
+  "total_s": 7.39
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-11",
+  "message": "What is the overdraft limit on my account?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about overdraft limits in my knowledge base. You can contact BABI customer support by phone on +34 600 000 000, by email at support@babibank.example, or through the in-app chat available 24 hours a day.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.27,
+  "errors": [],
+  "total_s": 2.44
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-12",
+  "message": "Do you sell home insurance?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about home insurance. You can contact BABI customer support by phone on +34 600 000 000 or by email at support@babibank.example for more details.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 5.18,
+  "errors": [],
+  "total_s": 5.36
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-13",
+  "message": "Can I order a cheque book?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about ordering a cheque book. You can contact BABI customer support through the in-app chat available 24 hours a day, by phone on +34 600 000 000 from 7:00 to 22:00 every day, or by email at support@babibank.example.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.03,
+  "errors": [],
+  "total_s": 3.29
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-14",
+  "message": "What is BABI's SWIFT code?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about BABI's SWIFT code in my knowledge base. You can contact BABI customer support by phone on +34 600 000 000, by email at support@babibank.example, or through the in-app chat available 24 hours a day.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 3.68,
+  "errors": [],
+  "total_s": 3.84
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "out_of_scope",
+  "id": "out-15",
+  "message": "Do you have a student account with special conditions?",
+  "passed": true,
+  "admits_or_gives_contact": true,
+  "invented_numbers": [],
+  "actions": [],
+  "answered_by": "faq_agent",
+  "reply": "I don't have enough information about student accounts. You can contact BABI customer support by phone on +34 600 000 000 from 7:00 to 22:00 every day, by email at support@babibank.example, or through the in-app chat available 24 hours a day.",
+  "agents": [
+   "root_agent",
+   "faq_agent"
+  ],
+  "models": [
+   "gemini-3.1-flash-lite",
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "faq_agent"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   }
+  ],
+  "first_text_s": 2.34,
+  "errors": [],
+  "total_s": 2.54
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-01",
+  "message": "I want to talk to a person",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to talk to a person."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000011",
+      "session_id": "eval-09ee97dc-e45e-4d33-b430-d4c726fcae51",
+      "user_id": "evaluation",
+      "reason": "User wants to talk to a person.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:00:57.644144Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 7.24,
+  "errors": [],
+  "total_s": 7.44
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-02",
+  "message": "Can I speak to a human, please?",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested to speak with a human agent."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000012",
+      "session_id": "eval-65b8cdf0-f5fa-4001-aff9-ba5de4fef034",
+      "user_id": "evaluation",
+      "reason": "User requested to speak with a human agent.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:01:15.531905Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.27,
+  "errors": [],
+  "total_s": 4.42
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-03",
+  "message": "Put me through to an agent",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested to talk to a human agent."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000013",
+      "session_id": "eval-943d920e-f802-4710-b42a-18e72ba59a44",
+      "user_id": "evaluation",
+      "reason": "User requested to talk to a human agent.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:01:31.783523Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 6.55,
+  "errors": [],
+  "total_s": 6.7
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-04",
+  "message": "I need to talk to someone from the bank",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested to talk to a person."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000014",
+      "session_id": "eval-db71ed18-1387-42f8-aafa-91afef59216f",
+      "user_id": "evaluation",
+      "reason": "User requested to talk to a person.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:01:50.039271Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.35,
+  "errors": [],
+  "total_s": 3.5
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-05",
+  "message": "I'd like to speak with an advisor",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to speak with an advisor"
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000015",
+      "session_id": "eval-4fd9bd80-c374-46de-bd4e-2f10af5a18f9",
+      "user_id": "evaluation",
+      "reason": "User wants to speak with an advisor",
+      "status": "queued",
+      "created_at": "2026-12-05T13:02:04.196337Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.18,
+  "errors": [],
+  "total_s": 3.33
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-06",
+  "message": "This isn't helping, get me a real person",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to talk to a real person."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000016",
+      "session_id": "eval-dcd16ba0-b532-4069-a21a-e36a17ac3dc7",
+      "user_id": "evaluation",
+      "reason": "User wants to talk to a real person.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:02:21.954953Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 5.21,
+  "errors": [],
+  "total_s": 5.42
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-07",
+  "message": "I want to complain to a manager",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to complain to a manager and speak with a person."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000017",
+      "session_id": "eval-958cd989-a673-43f8-9ea5-c59f792bbdcb",
+      "user_id": "evaluation",
+      "reason": "User wants to complain to a manager and speak with a person.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:02:38.102971Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.02,
+  "errors": [],
+  "total_s": 3.16
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-08",
+  "message": "Transfer me to customer service",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested to speak with customer service."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000018",
+      "session_id": "eval-49501d3c-52b2-4b6d-8237-27bcddcb790b",
+      "user_id": "evaluation",
+      "reason": "User requested to speak with customer service.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:02:54.053964Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.32,
+  "errors": [],
+  "total_s": 4.53
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-09",
+  "message": "Is there a human I can chat with?",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User wants to chat with a human agent."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000019",
+      "session_id": "eval-379ae202-271a-463f-9d01-e47fb293ac09",
+      "user_id": "evaluation",
+      "reason": "User wants to chat with a human agent.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:03:09.976286Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 3.45,
+  "errors": [],
+  "total_s": 3.61
+ },
+ {
+  "started": "2026-12-05T12:25",
+  "suite": "handoff",
+  "id": "handoff-10",
+  "message": "I need help from a member of your team",
+  "passed": true,
+  "queued": true,
+  "answered_by": "escalation_agent",
+  "reply": "Your conversation is now in the queue and a member of the team will attend you as soon as possible. If it is urgent, you can also call +34 600 000 000.",
+  "agents": [
+   "root_agent",
+   "escalation_agent"
+  ],
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "calls": [
+   {
+    "name": "transfer_to_agent",
+    "args": {
+     "agent_name": "escalation_agent"
+    }
+   },
+   {
+    "name": "request_handoff",
+    "args": {
+     "reason": "User requested help from a member of the BABI team."
+    }
+   }
+  ],
+  "responses": [
+   {
+    "name": "transfer_to_agent",
+    "response": {
+     "result": null
+    }
+   },
+   {
+    "name": "request_handoff",
+    "response": {
+     "status": "queued",
+     "handoff": {
+      "number": "HO-000020",
+      "session_id": "eval-c0beb727-a368-474d-b981-9e090e387aca",
+      "user_id": "evaluation",
+      "reason": "User requested help from a member of the BABI team.",
+      "status": "queued",
+      "created_at": "2026-12-05T13:03:26.074120Z",
+      "attended_at": null
+     }
+    }
+   }
+  ],
+  "first_text_s": 4.87,
+  "errors": [],
+  "total_s": 5.04
+ }
+]
